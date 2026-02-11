@@ -1,0 +1,25 @@
+# Runtime data
+data/
+
+# Generated config (contains secrets)
+.env
+.env.web
+Revolt.toml
+
+# Compose overrides
+compose.override.yml
+
+# Rust build artifacts
+backend/target/
+backend/.data/
+
+# Node
+node_modules/
+
+# Frontend build output
+frontend/packages/client/dist/
+frontend/packages/client/styled-system/
+
+# OS
+.DS_Store
+Thumbs.db
