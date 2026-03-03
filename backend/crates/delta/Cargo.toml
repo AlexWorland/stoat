@@ -14,7 +14,7 @@ rand = "0.8.5"
 redis-kiss = "0.1.4"
 
 # Utility
-lru = "0.7.0"
+lru = "0.16.3"
 url = "2.2.2"
 log = "0.4.11"
 dashmap = "5.2.0"

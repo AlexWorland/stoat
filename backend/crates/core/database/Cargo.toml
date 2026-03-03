@@ -48,7 +48,7 @@ revolt-parser = { version = "0.11.0", path = "../parser" }
 
 # Utility
 log = "0.4"
-lru = "0.11.0"
+lru = "0.16.3"
 rand = "0.8.5"
 ulid = "1.0.0"
 nanoid = "0.4.0"
